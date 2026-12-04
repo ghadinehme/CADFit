@@ -112,15 +112,28 @@ process_single_stl("abc_hard/00013080.stl",
 
 ---
 
+## More from this line of work
+
+| Project | Links |
+|---|---|
+| 🤖 **[RoboBuilder](https://github.com/ghadinehme/RoboBuilder)**: coding agents design robots that are built and tested in the real world | [project page](https://ghadinehme.com/robobuilder.github.io/) |
+| 📐 **[StepCAD](https://github.com/ghadinehme/StepCAD)** (NeurIPS 2026): mesh → editable CAD with an LLM policy + tree search | [project page](https://ghadinehme.com/stepcad.github.io/) |
+| 🎬 **[VideoCAD](https://github.com/ghadinehme/VideoCAD)** (NeurIPS 2025): learning CAD UI interactions from 41K+ videos | [project page](https://ghadinehme.com/videocad.github.io/) |
+| 🚗 **[LAMP](https://github.com/ghadinehme/LAMP)** (ICML 2026): parameter-controlled 3D generation from few examples | [project page](https://ghadinehme.com/lamp.github.io/) |
+
+Follow updates: [ghadinehme.com](https://ghadinehme.com) · [X @GhadiNehme123](https://x.com/GhadiNehme123) · [LinkedIn](https://www.linkedin.com/in/ghadi-nehme/)
+
+---
+
 ## Citation
 
 If you find our work helpful, please consider citing:
 
 ```bibtex
-@article{nehme2026cadfit,
+@inproceedings{nehme2026cadfit,
   title={CADFit: Precise Mesh-to-CAD Program Generation with Hybrid Optimization},
   author={Nehme, Ghadi and Whalen, Eamon and Ahmed, Faez},
-  journal={arXiv preprint arXiv:2605.01171},
+  booktitle={Proceedings of the 43rd International Conference on Machine Learning (ICML)},
   year={2026}
 }
 ```
